@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Zone | Registration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background: linear-gradient(135deg, #00b4db, #0083b0); 
+            min-height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            margin: 0; 
+        }
+        .container { 
+            width: 90%; 
+            max-width: 600px; 
+            background: white; 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+            text-align: center;
+        }
+        .logo-box img { 
+            width: 120px; 
+            height: 120px; 
+            border-radius: 50%; 
+            border: 4px solid #00b4db;
+            margin-bottom: 10px;
+        }
+        h1 { color: #0083b0; margin: 0; font-size: 28px; }
+        p { color: #666; font-size: 14px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="logo-box">
+        <img src="logo.png" alt="Smart Study Zone Logo" onerror="this.src='https://via.placeholder.com/120?text=SSZ+Logo'">
+    </div>
+    <h1>Smart Study Zone</h1>
+    <p>Empowering Students for a Brighter Future</p>
+    
+    <div style="padding: 20px; border: 2px dashed #00b4db; border-radius: 10px; color: #0083b0;">
+        <b>Step 1 Complete:</b> File aur Design ready hai. <br>
+        Kya aapne `registration.html` bana kar save kar li?
+    </div>
+</div>
+
+</body>
+</html>
+<form id="registrationForm">
+        <div style="margin-bottom: 15px; text-align: left;">
+            <label style="font-weight: 600; font-size: 13px;">STUDENT NAME</label>
+            <input type="text" name="Student_Name" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 15px; text-align: left;">
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">FATHER'S NAME</label>
+                <input type="text" name="Father_Name" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">MOTHER'S NAME</label>
+                <input type="text" name="Mother_Name" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 15px; text-align: left;">
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">DATE OF BIRTH</label>
+                <input type="date" name="DOB" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">CATEGORY</label>
+                <input type="text" name="Category" placeholder="GEN/OBC/SC/ST" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 15px; text-align: left;">
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">AADHAR NUMBER</label>
+                <input type="number" name="Aadhar" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">MOBILE NUMBER</label>
+                <input type="number" name="Mobile" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 15px; text-align: left;">
+            <label style="font-weight: 600; font-size: 13px;">EMAIL ADDRESS (FOR OTP)</label>
+            <div style="display: flex; gap: 5px;">
+                <input type="email" id="email" name="Email" style="flex: 2; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+                <button type="button" style="flex: 1; background: #00b4db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: 600;">Get OTP</button>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 15px; text-align: left;">
+            <label style="font-weight: 600; font-size: 13px;">ENTER 4-DIGIT OTP</label>
+            <input type="number" id="otpInput" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" placeholder="Check your email">
+        </div>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 15px; text-align: left;">
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">DISTRICT</label>
+                <input type="text" name="District" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+            <div style="flex: 1;">
+                <label style="font-weight: 600; font-size: 13px;">STATE</label>
+                <input type="text" name="State" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 15px; text-align: left;">
+            <label style="font-weight: 600; font-size: 13px;">COUNTRY</label>
+            <input type="text" name="Country" value="India" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required>
+        </div>
+        <div style="margin-bottom: 20px; text-align: left;">
+            <label style="font-weight: 600; font-size: 13px;">FULL ADDRESS</label>
+            <textarea name="Address" rows="2" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required></textarea>
+        </div>
+
+        <button type="submit" style="width: 100%; padding: 15px; background: #0083b0; color: white; border: none; border-radius: 8px; font-size: 18px; font-weight: 600; cursor: pointer;">
+            CONFIRM REGISTRATION
+        </button>
+    </form>
+    <script>
+    // Aapka naya Smart Study Zone URL
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbzz0SNg0sZpZMkLSOieiEQKoib0zFee_WujsNYHIiI1NmstbrZmC7Ep4TQq7_8n8WTc/exec';
+    let generatedOTP = null;
+
+    // OTP bhejne ka function
+    async function sendRealOTP() {
+        const email = document.getElementById('email').value;
+        const otpBtn = document.querySelector('button[type="button"]');
+        
+        if(!email) { 
+            alert("Kripya pehle Email ID bhariye!"); 
+            return; 
+        }
+
+        otpBtn.innerHTML = "Wait...";
+        otpBtn.disabled = true;
+
+        try {
+            const response = await fetch(`${scriptURL}?action=sendOTP&Email=${email}`);
+            const otp = await response.text();
+            generatedOTP = otp.trim();
+            alert("OTP aapki email par bhej diya gaya hai!");
+            otpBtn.innerHTML = "Resend OTP";
+            otpBtn.disabled = false;
+        } catch (err) {
+            alert("Error! Kripya check karein ki Script 'Anyone' par deploy hai ya nahi.");
+            otpBtn.innerHTML = "Get OTP";
+            otpBtn.disabled = false;
+        }
+    }
+
+    // Button par function connect karna
+    document.querySelector('button[type="button"]').onclick = sendRealOTP;
+
+    // Form submit karne ka function
+    document.getElementById('registrationForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const userOTP = document.getElementById('otpInput').value;
+        const submitBtn = document.querySelector('button[type="submit"]');
+
+        if(userOTP !== generatedOTP) {
+            alert("Galat OTP! Kripya sahi code daalein.");
+            return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = "Saving Data... Please Wait";
+
+        fetch(scriptURL, { method: 'POST', body: new FormData(e.target)})
+            .then(res => {
+                alert("Mubarak ho! Smart Study Zone mein registration safal raha.");
+                e.target.reset();
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = "CONFIRM REGISTRATION";
+            })
+            .catch(err => {
+                alert("Data save karne mein dikat aayi.");
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = "CONFIRM REGISTRATION";
+            });
+    });
+</script>
